@@ -357,6 +357,7 @@ Free for a limited time!
 - [GitHub Salesforce Deploy Tool](https://github.com/afawcett/githubsfdeploy): Updated deployment tool with modern Salesforce DX support
 - [SFDX Git Delta](https://github.com/scolladon/sfdx-git-delta): Optimized deployment based on git changes
 - [SF Power Scripts](https://github.com/dxatscale/sfpowerscripts): Modern build automation toolkit
+- [sf-plugin-permission-sets](https://github.com/zaclummys/sf-plugin-permission-sets#readme): Declarative, GitOps-style management of permission set assignments, defined in version-controlled YAML and reconciled with plan/apply like Terraform
 
 #### API & Integration Tools
 - [Workbench Reloaded](https://workbench.developerforce.com): Enhanced version of the classic Workbench
