@@ -244,6 +244,7 @@ Free for a limited time!
 - [ApexMocks](https://github.com/financialforcedev/fflib-apex-mocks): Sophisticated mocking framework for unit testing.
 - [Apex Test Kit](https://github.com/apexfarm/ApexTestKit): Generate massive sObject data for Apex test classes.
 - [Force.com Test Framework](https://github.com/wadewegner/Force.com-Test-Framework): Comprehensive test automation framework.
+- [Hercules](https://github.com/test-zeus-ai/testzeus-hercules): Open-source QA agent that explores web apps, including Salesforce, in a real browser, reports only bugs it can reproduce, and exports plain Playwright or pytest tests.
 
 #### API Integration Libraries
 - [JSforce](https://github.com/jsforce/jsforce): JavaScript library for Salesforce API integration.
