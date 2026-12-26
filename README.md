@@ -255,6 +255,7 @@ Free for a limited time!
 - [SFDX Git Delta](https://github.com/scolladon/sfdx-git-delta): Git-based deployment for Salesforce.
 - [CumulusCI](https://github.com/SFDO-Tooling/CumulusCI): Build and release automation tool.
 - [Package XML Generator](https://github.com/sergeygalkin/package-xml): Generate package.xml files for deployment.
+- [salesforce-cicd-github-actions](https://github.com/secretagent24dev/salesforce-cicd-github-actions#readme): GitHub Actions pipeline with delta deployments since the last successful deploy, automatic Apex test selection, a data-loss guard and a weekly drift check.
 
 #### Data Management
 - [Declarative Lookup Rollup Summaries](https://github.com/DLRS/dlrs): Create rollup summaries without code.
