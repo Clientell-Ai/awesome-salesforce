@@ -133,6 +133,7 @@ Maintained by [Clientell.](https://www.getclientell.com)
 - [qrev](https://github.com/qrev-ai/qrev): Open Source AI First alternative to Salesforce
 - [aquivalabs/my-org-butler](https://github.com/aquivalabs/my-org-butler): AI Agent for Salesforce Utility Bar
 - [coral-cloud](https://github.com/trailheadapps/coral-cloud): Sample application for Data Cloud and Agents
+- [salesforce-agentforce-lead-agent](https://github.com/secretagent24dev/salesforce-agentforce-lead-agent#readme): Apex actions for an Agentforce agent that qualifies website visitors, books meetings in free calendar slots and hands over to a person, with guardrails and tests.
 
 #### Implementation Guides
 
